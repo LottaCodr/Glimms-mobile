@@ -105,8 +105,8 @@
       "fallbackToCacheTimeout": 0
     },
     "extra": {
-      "apiUrl": "https://glimms-api.onrender.com",
-      "wsUrl": "https://glimms-api.onrender.com",
+      "apiUrl": "https://glimms-api-pf32.onrender.com",
+      "wsUrl": "https://glimms-api-pf32.onrender.com",
       "router": {},
       "eas": {
         "projectId": "2b4900ae-b72b-4376-804c-1b71e72282ec"
