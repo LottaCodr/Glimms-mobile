@@ -246,8 +246,8 @@ export default function NewProfileScreen() {
               accessibilityRole="button"
               accessibilityLabel="Confirm your email. Resend the confirmation email."
             >
-              <AppIcon name="mail-unread-outline" size={18} color={Colors.gold} />
-              <View style={{ flex: 1, marginLeft: 12 }}>
+              <AppIcon name="mail-unread-outline" size={18} color={Colors.gold} style={{ flexShrink: 0 }} />
+              <View style={styles.verifyCopy}>
                 <Text style={styles.verifyTitle}>Confirm your email</Text>
                 <Text style={styles.verifySub}>
                   {resending ? 'Sending…' : 'We sent a link to your inbox. Tap to send it again.'}
@@ -493,9 +493,12 @@ const styles = StyleSheet.create({
   },
   modalBtn: { flex: 1, height: 44, borderRadius: Radius.md, alignItems: 'center', justifyContent: 'center' },
   verifyCard: {
-    flexDirection: 'row', alignItems: 'center', padding: 14, marginBottom: Spacing.md,
+    flexDirection: 'row', alignItems: 'center', gap: 12,
+    paddingHorizontal: 14, paddingVertical: 14,
+    marginHorizontal: Spacing.lg, marginBottom: Spacing.md,
     borderRadius: Radius.md, borderWidth: 1, borderColor: Colors.gold, backgroundColor: 'rgba(191,146,69,0.08)',
   },
-  verifyTitle: { color: Colors.text, fontWeight: '700', fontSize: 14 },
-  verifySub: { color: Colors.mid, fontSize: 12, marginTop: 2 },
+  verifyCopy: { flex: 1, minWidth: 0 },
+  verifyTitle: { color: Colors.text, fontWeight: '700', fontSize: 14, flexShrink: 1 },
+  verifySub: { color: Colors.mid, fontSize: 12, lineHeight: 17, marginTop: 2, flexShrink: 1 },
 })
