@@ -29,7 +29,6 @@ services:
     # The image carries the detection, CLIP and segmentation models. Eight
     # processes plus those models need ~2 GB; smaller plans are OOM-killed.
     plan: standard
-    healthCheckPath: /livez
     envVars:
       - key: GLIMMS_ENV
         value: production
